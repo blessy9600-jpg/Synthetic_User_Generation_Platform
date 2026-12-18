@@ -1,8 +1,0 @@
-.env
-.venv/
-venv/
-__pycache__/
-*.pyc
-database/*.db
-database/.secret_key
-reports/*.pdf
